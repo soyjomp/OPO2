@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 20: Protecció de dades de caràcter personal | OpoGene</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-body: #ffffff;
+            --bg-card: #f8fafc;
+            --accent: #22c55e;
+            --text-main: #1e293b;
+            --header-grad: linear-gradient(135deg, #064e3b 0%, #16a34a 100%);
+            --border: #e2e8f0;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            font-family: 'Outfit', sans-serif;
+            padding: 20px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .notes-container { max-width: 900px; margin: 0 auto; }
+
+        .mission-header {
+            background: var(--header-grad);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+        .mission-header h1 { font-size: 1.8rem; font-weight: 800; margin: 0; text-transform: uppercase; }
+        .mission-header p { font-size: 1rem; opacity: 0.9; margin-top: 10px; }
+        .mission-slogan {
+            font-size: 0.95rem;
+            color: #dcfce7;
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        .section-title {
+            border-bottom: 2px solid var(--accent);
+            color: #22c55e;
+            font-size: 1.3rem;
+            margin: 35px 0 15px;
+            padding-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .data-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .important-list { list-style: none; padding: 0; }
+        .important-list li { 
+            background: white; 
+            margin-bottom: 8px; 
+            padding: 12px; 
+            border-radius: 8px; 
+            border-left: 4px solid var(--accent);
+            font-size: 0.95rem;
+        }
+
+        .table-container { overflow-x: auto; margin-top: 15px; }
+        .level-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; background: white; }
+        .level-table th { background: #22c55e; color: white; padding: 12px; text-align: left; }
+        .level-table td { border: 1px solid var(--border); padding: 12px; }
+
+        .highlight-box {
+            background: #f0fdf4;
+            border: 1px solid var(--accent);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .btn-back {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="notes-container">
+        <a href="../index.html" class="btn-back">⬅ TORNAR AL LLISTAT DEL BLOC</a>
+
+        <header class="mission-header">
+            <h1>TEMA 20: PROTECCIÓ DE DADES DE CARÀCTER PERSONAL</h1>
+            <p>Marc normatiu, principis rectors i drets en la gestió de Parcs i Jardins</p>
+            <div class="mission-slogan">Tant de bo assoleixis tots els teus propòsits de futur!</div>
+        </header>
+
+        <h2 class="section-title">1. DISPOSICIONS GENERALS I PRINCIPIS RECTORS</h2>
+        <div class="data-card">
+            <p>El Reglament General de Protecció de Dades (RGPD) i la Llei Orgànica 3/2018 (LOPDGDD) regulen el tractament de les dades dels ciutadans:</p>
+            <ul class="important-list">
+                <li><b>Dada personal:</b> Qualsevol informació sobre una persona física identificada o identificable (nom, DNI, adreça, telèfon, correu).</li>
+                <li><b>Principis del tractament:</b> Licitud, lleialtat i transparència, limitació de la finalitat, minimització de dades, exactitud, limitació del termini de conservació, integritat i confidencialitat.</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title">2. CATEGORIES ESPECIALS I ROLS EN EL TRACTAMENT</h2>
+        <div class="data-card">
+            <p>Existeixen tipologies diferents de dades i figures legals que intervenen en la seva gestió:</p>
+            
+            <div class="table-container">
+                <table class="level-table">
+                    <thead>
+                        <tr>
+                            <th>Concepte</th>
+                            <th>Definició</th>
+                            <th>Utilitat a Parcs i Jardins</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>Categories especials de dades</b></td>
+                            <td>Dades que revelen l'origen ètnic, opinions polítiques, conviccions religioses, dades de salut o orientació sexual.</td>
+                            <td>Tractar-les amb el màxim nivell de seguretat; per exemple, en l'adaptació de llocs de treball per a personal amb discapacitat.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Responsable del tractament</b></td>
+                            <td>L'òrgan que decideix sobre la finalitat i els mitjans del tractament (ex. Ajuntament de Barcelona).</td>
+                            <td>Defineix els procediments de recollida de dades a través de les instàncies.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Encarregat del tractament</b></td>
+                            <td>La persona o empresa externa que tracta les dades per compte del responsable (ex. l'empresa de manteniment de parcs).</td>
+                            <td>Ha de signar un contracte d'accés a dades d'acord amb l'article 28 de l'RGPD.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <h2 class="section-title">3. DRETS DE LES PERSONES INTERESSADES I APLICACIÓ PRÀCTICA</h2>
+        <div class="data-card">
+            <ul class="important-list">
+                <li><b>Drets ARCO-POL:</b> Accés, Rectificació, Supressió (dret a l'oblit), Limitació del tractament, Portabilitat i Oposició.</li>
+                <li><b>Atenció al ciutadà:</b> Com a auxiliar administratiu, si un veí sol·licita l'accés a les seves dades d'una incidència registrada, s'han de facilitar els mitjans oficials i derivar la petició al delegat de protecció de dades (DPD).</li>
+                <li><b>Confidencialitat:</b> No deixar dades de ciutadans visibles a les pantalles o taules de l'oficina per evitar accessos no autoritzats.</li>
+            </ul>
+            
+            <div class="highlight-box">
+                <p><b>Dada clau opos:</b> Recorda que, per defecte, el termini màxim per respondre a l'exercici de qualsevol dret dels interessats és d'<strong>1 mes</strong> des de la recepció de la sol·licitud.</p>
+            </div>
+        </div>
+
+        <footer style="text-align: center; margin-top: 30px; font-size: 0.8rem; color: #64748b;">
+            OpoGene: Resum Tècnic Tema 20
+        </footer>
+    </div>
+
+</body>
+</html>

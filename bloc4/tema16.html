@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 16: Treball amb MS Excel | OpoGene</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-body: #ffffff;
+            --bg-card: #f8fafc;
+            --accent: #22c55e;
+            --text-main: #1e293b;
+            --header-grad: linear-gradient(135deg, #064e3b 0%, #16a34a 100%);
+            --border: #e2e8f0;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            font-family: 'Outfit', sans-serif;
+            padding: 20px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .notes-container { max-width: 900px; margin: 0 auto; }
+
+        .mission-header {
+            background: var(--header-grad);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+        .mission-header h1 { font-size: 1.8rem; font-weight: 800; margin: 0; text-transform: uppercase; }
+        .mission-header p { font-size: 1rem; opacity: 0.9; margin-top: 10px; }
+        .mission-slogan {
+            font-size: 0.95rem;
+            color: #dcfce7;
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        .section-title {
+            border-bottom: 2px solid var(--accent);
+            color: #22c55e;
+            font-size: 1.3rem;
+            margin: 35px 0 15px;
+            padding-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .data-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .important-list { list-style: none; padding: 0; }
+        .important-list li { 
+            background: white; 
+            margin-bottom: 8px; 
+            padding: 12px; 
+            border-radius: 8px; 
+            border-left: 4px solid var(--accent);
+            font-size: 0.95rem;
+        }
+
+        .table-container { overflow-x: auto; margin-top: 15px; }
+        .level-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; background: white; }
+        .level-table th { background: #22c55e; color: white; padding: 12px; text-align: left; }
+        .level-table td { border: 1px solid var(--border); padding: 12px; }
+
+        .highlight-box {
+            background: #f0fdf4;
+            border: 1px solid var(--accent);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .btn-back {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="notes-container">
+        <a href="../index.html" class="btn-back">⬅ TORNAR AL LLISTAT DEL BLOC</a>
+
+        <header class="mission-header">
+            <h1>TEMA 16: TREBALL AMB MS EXCEL</h1>
+            <p>Eines, creació i utilització en la gestió administrativa de Parcs i Jardins</p>
+            <div class="mission-slogan">Apunts!</div>
+        </header>
+
+        <h2 class="section-title">1. CREACIÓ, EDICIÓ I FORMATS A EXCEL</h2>
+        <div class="data-card">
+            <p>El full de càlcul és una eina essencial per gestionar dades numèriques i inventaris de l'administració:</p>
+            <ul class="important-list">
+                <li><b>Creació i edició:</b> Introducció de dades (text, números i dates) dins de les cel·les organitzades en files i columnes.</li>
+                <li><b>Formats de cel·la:</b> Aplicació de formats numèrics (moneda, percentatge, decimals) per assegurar una representació clara i professional de la informació.</li>
+                <li><b>Eines de format condicional:</b> Resaltar cel·les automàticament segons el seu valor, útil per identificar incidències urgents o llindars de material.</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title">2. FÓRMULES, FUNCIONS I GRÀFICS</h2>
+        <div class="data-card">
+            <p>L'ús de càlculs automàtics i gràfics facilita la presa de decisions i la representació visual de les dades:</p>
+            
+            <div class="table-container">
+                <table class="level-table">
+                    <thead>
+                        <tr>
+                            <th>Eina</th>
+                            <th>Concepte</th>
+                            <th>Utilitat a Parcs i Jardins</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>Fórmules i Funcions</b></td>
+                            <td>Operacions matemàtiques o lògiques (com ara <code>SUMA</code>, <code>PROMITJÀ</code>, <code>CONTAR</code> o <code>SI</code>).</td>
+                            <td>Càlcul de hores de neteja, despeses de manteniment i reculls de consum d'aigua.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Gràfics</b></td>
+                            <td>Representació visual de dades mitjançant barres, línies o sectors.</td>
+                            <td>Visualització de l'evolució mensual de recursos emprats i incidències solucionades.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <h2 class="section-title">3. APLICACIÓ PRÀCTICA PER A AUXILIAR ADMINISTRATIU</h2>
+        <div class="data-card">
+            <ul class="important-list">
+                <li><b>Inventari i control:</b> Mantenir bases de dades actualitzades sobre els estocs d'eines i plantes del departament de Parcs i Jardins.</li>
+                <li><b>Planificació de tasques:</b> Crear calendaris de manteniment i registres de control de qualitat dels parcs.</li>
+            </ul>
+            
+            <div class="highlight-box">
+                <p><b>Dada clau opos:</b> Recorda que totes les fórmules a Excel comencen sempre amb el signe del signe igual (<strong>=</strong>).</p>
+            </div>
+        </div>
+
+        <footer style="text-align: center; margin-top: 30px; font-size: 0.8rem; color: #64748b;">
+            OpoGene: Resum Tècnic Tema 16
+        </footer>
+    </div>
+
+</body>
+</html>
